@@ -1,0 +1,26 @@
+# 凭据与临时文件
+.env
+.env.*
+*.token
+*.key
+
+# 输出产物
+exports/
+*.xlsx
+*.pdf
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 日志
+*.log
